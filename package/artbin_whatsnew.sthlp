@@ -7,7 +7,8 @@
 {phang}
 {bf:What's new in artbin} {hline 2} Changes from {cmd:artbin} version 1.1.2 to version 2.0.2, and from version 2.1.2 to version 2.1.3
 
-{title:New features}
+
+{title:New features in version 2.0.2}
 
 {pstd}
 A {opt margin(#)} option for 2-group trials has been included.
@@ -36,7 +37,7 @@ A loss to follow-up option is now available ({opt ltfu(#)}).
 {p_end}
 
 
-{title:New syntax}
+{title:New syntax in version 2.0.2}
 
 {pstd} Some improvements have been made to {cmd:artbin}.  The user will need to alter previous coding using {cmd:artbin} to
 accomodate the following changes. 
@@ -86,7 +87,8 @@ have been streamlined to only include results as opposed to user-inputted option
 {pstd} The text output has been changed from {it:p0} and {it:p1} to {it:pi1} and {it:pi2}.
 Therefore the control group event probability for non-inferiority trials is {it:pi1}.  
 
-{title:Program structure}
+
+{title:Program structure in version 2.0.2}
 
 {pstd}
 {cmd:artbin} calls a subroutine {cmd:art2bin} for all 2-group trials, which also allows for substantial-superiority
@@ -141,6 +143,7 @@ more than two groups; very small event probabilities in {opt pr()} are no longer
 the conditional test ({opt condit}) is no longer labelled as a score test;
 {opt doses()} are shown as entered instead of rounded to 2 decimal places.
 
+
 {title:Authors}
 
 {pstd}Abdel Babiker, MRC Clinical Trials Unit at UCL{break}
@@ -160,3 +163,5 @@ the conditional test ({opt condit}) is no longer labelled as a score test;
 
 {pstd}Ian White, MRC Clinical Trials Unit at UCL{break}
 {browse "mailto:ian.white@ucl.ac.uk":Ian White}
+
+{pstd}The MRC Clinical Trials Unit at UCL is now the UCL Innovative Clinical Trials Unit.{break}

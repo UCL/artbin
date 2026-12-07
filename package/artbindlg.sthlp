@@ -158,7 +158,7 @@ Wald test and local alternatives.
 Continuity correction and the conditional case.
 {p_end}
 {p 0 4}
-Also an error message will be produced for > 2 groups if the user specifies less numbers
+Also an error message will be produced for > 2 groups if the user specifies fewer numbers
 in {opt aratios()} than in {opt pr()}.
 
 {marker examples}{...}

@@ -61,7 +61,6 @@
 {synopt :{opt wa:ld}}applies a Wald test{p_end}
 {synopt :{opt c:correct}}applies a continuity correction{p_end}
 
-
 {syntab:Method}
 {synopt :{opt lo:cal}}calculates under local alternatives (only valid for small treatment effects){p_end}
 {synopt :{opt noround}}the calculated sample size in each group should not be rounded up to the nearest integer{p_end}
@@ -157,7 +156,7 @@ to specify whether the outcome is {opt favourable} or {opt unfavourable}.
 If either option is used, {cmd:artbin} checks the assumptions;
 otherwise, it infers the favourability status.  Both American and 
 English spellings are allowed.
-With more than two groups these options are ignored and a warning is shown.
+With more than two groups, these options are ignored and a warning is shown.
 
 {dlgtab:Power and sample size}
 
