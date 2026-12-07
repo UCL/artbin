@@ -2,18 +2,18 @@
 . 
 . which artbin
 c:\ian\git\artbin\package\artbin.ado
-*!version 2.1.2 IW     19feb2026
+*!version 2.1.3 TMP    26nov2026
 
 . which art2bin
 c:\ian\git\artbin\package\art2bin.ado
-*!version 1.01  09june2022
+*!version 1.02  26nov2026  TMP   
 
 . 
 . 
 . * evaluate ltfu() for power->n
 . artbin, pr(.02 .02) margin(.02) noround
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -32,7 +32,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -51,7 +51,7 @@ Expected number of events per group    17.44 17.44
 
 . artbin, pr(.02 .02) margin(.02) noround ltfu(.1)
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -70,7 +70,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -100,7 +100,7 @@ Results to compare:  34.874733 34.874733
 . * evaluate ltfu() for n->power
 . artbin, pr(.02 .02) margin(.02) noround n(1000) ltfu(.1)
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -119,7 +119,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -138,7 +138,7 @@ Expected number of events per group    9 9
 
 . artbin, pr(.02 .02) margin(.02) noround n(900)
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -157,7 +157,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -191,7 +191,7 @@ Results to compare:  .5007017 .5007017
   6.         assert reldif(r(n), `norig') < 1E-7
   7. }
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -210,7 +210,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -225,7 +225,7 @@ Expected total number of events        18
 Expected number of events per group    6 12
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -244,7 +244,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -260,7 +260,7 @@ Expected number of events per group    6 12
 ------------------------------------------------------------------------------
 Results to compare:  1000 1000
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -277,7 +277,7 @@ Statistical test assumed               unconditional comparison of 2
 Local or distant                       distant
 Continuity correction                  no
 
-Anticipated event probabilities        0.020  0.040 
+Anticipated event probabilities        0.020 0.040
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -292,7 +292,7 @@ Expected total number of events        30
 Expected number of events per group    6 24
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -309,7 +309,7 @@ Statistical test assumed               unconditional comparison of 2
 Local or distant                       distant
 Continuity correction                  no
 
-Anticipated event probabilities        0.020  0.040 
+Anticipated event probabilities        0.020 0.040
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -325,7 +325,7 @@ Expected number of events per group    6 24
 ------------------------------------------------------------------------------
 Results to compare:  999.99996 1000
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -355,7 +355,7 @@ Expected total number of events        30
 Expected number of events per group    9 12 9
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -386,7 +386,7 @@ Expected number of events per group    9 12 9
 ------------------------------------------------------------------------------
 Results to compare:  1000 1000
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -406,6 +406,7 @@ Linear trend test: doses are           1, 2, 3
 Anticipated event probabilities        0.020 0.040 0.060
 
 Alpha                                  0.050 (two-sided)
+                                        (taken as .025 one-sided)
 Power (calculated)                     0.706
 
 Loss to follow up assumed              10%
@@ -417,7 +418,7 @@ Expected total number of events        36
 Expected number of events per group    6 12 18
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -437,6 +438,7 @@ Linear trend test: doses are           1, 2, 3
 Anticipated event probabilities        0.020 0.040 0.060
 
 Alpha                                  0.050 (two-sided)
+                                        (taken as .025 one-sided)
 Power (designed)                       0.706
 
 Loss to follow up assumed              10%
@@ -454,7 +456,7 @@ Results to compare:  1000 1000
 . * check it works with non-integer ltfu*n
 . artbin, pr(.02 .02) margin(.02) ltfu(.05) n(1836)
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -473,7 +475,7 @@ Continuity correction                  no
 Null hypothesis                        H0: pi2 - pi1 >= .02
 Alternative hypothesis                 H1: pi2 - pi1 < .02
 
-Anticipated event probabilities        0.020  0.020 
+Anticipated event probabilities        0.020 0.020
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)

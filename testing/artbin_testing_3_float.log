@@ -1,7 +1,7 @@
 c:\ian\git\artbin\package\artbin.ado
-*!version 2.1.2 IW     19feb2026
+*!version 2.1.3 TMP    26nov2026
 c:\ian\git\artbin\package\art2bin.ado
-*!version 1.01  09june2022
+*!version 1.02  26nov2026  TMP   
 
 Performing iteration ...
 
@@ -22,7 +22,7 @@ Estimated sample sizes:
             N =     1,242
   N per group =       621
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -40,7 +40,7 @@ Local or distant                       distant
 Continuity correction                  yes
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.050  0.100 
+Anticipated event probabilities        0.050 0.100
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -72,7 +72,7 @@ Estimated sample sizes:
             N =     1,636
   N per group =       818
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -90,7 +90,7 @@ Local or distant                       distant
 Continuity correction                  yes
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.030  0.070 
+Anticipated event probabilities        0.030 0.070
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -122,7 +122,7 @@ Estimated sample sizes:
             N =       494
   N per group =       247
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -140,7 +140,7 @@ Local or distant                       distant
 Continuity correction                  yes
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.100  0.200 
+Anticipated event probabilities        0.100 0.200
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)
@@ -172,7 +172,7 @@ Estimated sample sizes:
             N =       286
   N per group =       143
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -190,7 +190,7 @@ Local or distant                       distant
 Continuity correction                  yes
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.100  0.010 
+Anticipated event probabilities        0.100 0.010
 
 Alpha                                  0.025 (two-sided)
                                         (taken as .0125 one-sided)
@@ -222,7 +222,7 @@ Estimated sample sizes:
             N =     2,054
   N per group =     1,027
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -240,7 +240,7 @@ Local or distant                       distant
 Continuity correction                  yes
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.150  0.200 
+Anticipated event probabilities        0.150 0.200
 
 Alpha                                  0.100 (two-sided)
                                         (taken as .05 one-sided)
@@ -272,7 +272,7 @@ Estimated sample sizes:
             N =       184
   N per group =        92
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -289,7 +289,7 @@ Statistical test assumed               unconditional comparison of 2
 Local or distant                       distant
 Continuity correction                  yes
 
-Anticipated event probabilities        0.300  0.100 
+Anticipated event probabilities        0.300 0.100
 
 Alpha                                  0.050 (two-sided)
                                         (taken as .025 one-sided)

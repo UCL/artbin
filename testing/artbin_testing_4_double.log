@@ -1,9 +1,9 @@
 c:\ian\git\artbin\package\artbin.ado
-*!version 2.1.2 IW     19feb2026
+*!version 2.1.3 TMP    26nov2026
 c:\ian\git\artbin\package\art2bin.ado
-*!version 1.01  09june2022
+*!version 1.02  26nov2026  TMP   
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -23,7 +23,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .2
 Alternative hypothesis                 H1: pi2 - pi1 < .2
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.300  0.100 
+Anticipated event probabilities        0.300 0.100
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -35,7 +35,7 @@ Expected total number of events        8
 Expected number of events per group    6 2
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -55,7 +55,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .1
 Alternative hypothesis                 H1: pi2 - pi1 < .1
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.250  0.150 
+Anticipated event probabilities        0.250 0.150
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -67,7 +67,7 @@ Expected total number of events        33.2
 Expected number of events per group    20.75 12.45
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -87,7 +87,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .15
 Alternative hypothesis                 H1: pi2 - pi1 < .15
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.200  0.300 
+Anticipated event probabilities        0.200 0.300
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -99,7 +99,7 @@ Expected total number of events        778
 Expected number of events per group    311.2 466.8
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -119,7 +119,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .1
 Alternative hypothesis                 H1: pi2 - pi1 < .1
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.150  0.200 
+Anticipated event probabilities        0.150 0.200
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -131,7 +131,7 @@ Expected total number of events        423.15
 Expected number of events per group    181.35 241.8
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -151,7 +151,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .05
 Alternative hypothesis                 H1: pi2 - pi1 < .05
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.100  0.100 
+Anticipated event probabilities        0.100 0.100
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -163,7 +163,7 @@ Expected total number of events        151.4
 Expected number of events per group    75.7 75.7
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -183,7 +183,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .15
 Alternative hypothesis                 H1: pi2 - pi1 < .15
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.300  0.250 
+Anticipated event probabilities        0.300 0.250
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -195,7 +195,7 @@ Expected total number of events        57.75
 Expected number of events per group    31.5 26.25
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -215,7 +215,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .2
 Alternative hypothesis                 H1: pi2 - pi1 < .2
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.250  0.250 
+Anticipated event probabilities        0.250 0.250
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -227,7 +227,7 @@ Expected total number of events        49.5
 Expected number of events per group    24.75 24.75
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -247,7 +247,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .05
 Alternative hypothesis                 H1: pi2 - pi1 < .05
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.200  0.100 
+Anticipated event probabilities        0.200 0.100
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -259,7 +259,7 @@ Expected total number of events        35.1
 Expected number of events per group    23.4 11.7
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -279,7 +279,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .1
 Alternative hypothesis                 H1: pi2 - pi1 < .1
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.150  0.150 
+Anticipated event probabilities        0.150 0.150
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
@@ -291,7 +291,7 @@ Expected total number of events        80.4
 Expected number of events per group    40.2 40.2
 ------------------------------------------------------------------------------
 
-ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.2 19feb2026)
+ART - ANALYSIS OF RESOURCES FOR TRIALS (binary version 2.1.3 26nov2026)
 ------------------------------------------------------------------------------
 A sample size program by Abdel Babiker, Patrick Royston, Friederike Barthel, 
 Ella Marley-Zagar and Ian White
@@ -311,7 +311,7 @@ Null hypothesis                        H0: pi2 - pi1 >= .1
 Alternative hypothesis                 H1: pi2 - pi1 < .1
 Algorithm used                         2-arm
 
-Anticipated event probabilities        0.100  0.150 
+Anticipated event probabilities        0.100 0.150
 
 Alpha                                  0.025 (one-sided)
 Power (designed)                       0.900
