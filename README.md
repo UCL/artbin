@@ -1,4 +1,4 @@
-<a href ="https://www.mrcctu.ucl.ac.uk/"><img src="MRCCTU_at_UCL_Logo.png" width="50%" /></a>
+<a href="https://www.ucl.ac.uk/population-health-sciences/clinical-trials-and-methodology/about/mrc-centre-research-excellence-clinical-trial-innovation-partnership-nihr"><img src="MRC_CoRE_lock in NIHR RGB.png" width="100%" /></a>
 
 # Sample size for trials with binary outcomes
 ## artbin: A unified Stata package for calculating sample sizes for trials with binary outcomes
